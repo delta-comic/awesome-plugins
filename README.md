@@ -57,8 +57,7 @@ ap:jmcomic
 
 - `packages/app`：唯一 Delta Comic 插件入口，注册 `comic`、`blog`、`novel`、
   `book-author`、`book` 五个技术路由。
-- `packages/sdk`：请求、分流、鉴权、分页、响应校验和图片解码。浏览器解码器从
-  `jmcomic-sdk/browser` 导出，Node/Sharp 解码器从 `jmcomic-sdk/node` 导出。
+- `packages/sdk`：请求、分流、鉴权、分页、响应校验和图片解码。浏览器与 Node.js 通过 `jm.image` 使用内联 WASM。
 - `script`：发布分支和 semantic-release。
 
 服务端没有官方 API 文档。SDK 的响应类型与解析规则来自解包。
